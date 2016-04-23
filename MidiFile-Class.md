@@ -1,4 +1,4 @@
-Represents a loaded *.mid file.
+_Represents a loaded *.mid file._
 
 **Namespace:** ReadMIDI
 
