@@ -1,4 +1,3 @@
-# MidiFile Class
 Represents a loaded *.mid file.
 
 **Namespace:** ReadMIDI
